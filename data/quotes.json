@@ -1,0 +1,18 @@
+{
+  "Business": [
+    {"text": "Opportunities don't happen. You create them.", "author": "Chris Grosser"},
+    {"text": "The purpose of business is to create and keep a customer.", "author": "Peter Drucker"}
+  ],
+  "Success": [
+    {"text": "Success usually comes to those who are too busy to be looking for it.", "author": "Henry David Thoreau"},
+    {"text": "The secret of getting ahead is getting started.", "author": "Mark Twain"}
+  ],
+  "Motivation": [
+    {"text": "It always seems impossible until it’s done.", "author": "Nelson Mandela"},
+    {"text": "Don’t watch the clock; do what it does. Keep going.", "author": "Sam Levenson"}
+  ],
+  "Technology": [
+    {"text": "Any sufficiently advanced technology is indistinguishable from magic.", "author": "Arthur C. Clarke"},
+    {"text": "The best way to predict the future is to invent it.", "author": "Alan Kay"}
+  ]
+}
